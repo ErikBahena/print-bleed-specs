@@ -55,10 +55,19 @@ Effective physical size at 600 DPI: 3.75" × 2.25"
 
 ---
 
-## Interactive Browser Tools (Free Preflight, Zero Uploads)
+## Interactive Browser Tools & Figma Plugin (Free Preflight, Zero Uploads)
 
+- **[TrimBox Web Studio (All 14 Presets)](https://trimbox-print.vercel.app)**
+- **[TrimBox Figma Community Plugin](https://www.figma.com/community/plugin/1711672692357927660)** *(Bleed guides, CMYK check & 600 DPI PDF TrimBox inside Figma)*
 - **[MOO 0.08" Bleed Checker](https://trimbox-print.vercel.app/moo-bleed-checker)**
-- **[GotPrint & VistaPrint 0.125" Bleed Checker](https://trimbox-print.vercel.app/gotprint-bleed-checker)**
+- **[GotPrint 0.125" Bleed Checker](https://trimbox-print.vercel.app/gotprint-bleed-checker)**
+- **[VistaPrint Bleed & Safe-Line Checker](https://trimbox-print.vercel.app/vistaprint-bleed-checker)**
+- **[Canva Print Bleed & 72 DPI Fixer](https://trimbox-print.vercel.app/canva-print-bleed-fix)**
+- **[MakePlayingCards (MPC) Poker & TCG Bleed Checker](https://trimbox-print.vercel.app/makeplayingcards-bleed-checker)**
+- **[Tarot Deck Card Bleed Checker (2.75×4.75")](https://trimbox-print.vercel.app/tarot-card-bleed-checker)**
+- **[Sticker Mule & Die-Cut Sticker Bleed Checker](https://trimbox-print.vercel.app/sticker-mule-bleed-checker)**
+- **[Export Figma to 600 DPI Print PDF](https://trimbox-print.vercel.app/figma-to-print-pdf)**
+- **[Half-Letter Zine & Mixam / KDP Bleed Checker](https://trimbox-print.vercel.app/zine-kdp-bleed-checker)**
 - **[Fix 72 DPI PNG Warning (`pHYs` Inspector)](https://trimbox-print.vercel.app/fix-png-dpi)**
 - **[PDF `TrimBox` & `BleedBox` Inspector](https://trimbox-print.vercel.app/pdf-trimbox-tool)**
 - **[CMYK Ink Coverage (TAC%) Checker](https://trimbox-print.vercel.app/cmyk-ink-coverage-checker)**

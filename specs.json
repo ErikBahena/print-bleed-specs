@@ -1,0 +1,13 @@
+[
+  { "id": "moo-us", "vendor": "MOO", "name": "MOO Standard US Card", "trimWIn": 3.5, "trimHIn": 2.0, "bleedIn": 0.08, "safeIn": 0.08, "bleedWIn": 3.66, "bleedHIn": 2.16 },
+  { "id": "gotprint-us", "vendor": "GotPrint / VistaPrint", "name": "US Standard Business Card", "trimWIn": 3.5, "trimHIn": 2.0, "bleedIn": 0.125, "safeIn": 0.125, "bleedWIn": 3.75, "bleedHIn": 2.25 },
+  { "id": "moo-orig", "vendor": "MOO", "name": "MOO Original Card", "trimWIn": 3.3, "trimHIn": 2.16, "bleedIn": 0.08, "safeIn": 0.08, "bleedWIn": 3.46, "bleedHIn": 2.32 },
+  { "id": "eu-uk-card", "vendor": "EU / UK Standard", "name": "EU / UK Card (85x55mm)", "trimWIn": 3.3465, "trimHIn": 2.1654, "bleedIn": 0.1181, "safeIn": 0.1181, "bleedWIn": 3.5827, "bleedHIn": 2.4016 },
+  { "id": "square-card", "vendor": "MOO / GotPrint", "name": "Square Card", "trimWIn": 2.56, "trimHIn": 2.56, "bleedIn": 0.08, "safeIn": 0.08, "bleedWIn": 2.72, "bleedHIn": 2.72 },
+  { "id": "postcard-6x4", "vendor": "USPS Standard", "name": "Postcard 6x4", "trimWIn": 6.0, "trimHIn": 4.0, "bleedIn": 0.125, "safeIn": 0.1875, "bleedWIn": 6.25, "bleedHIn": 4.25 },
+  { "id": "postcard-7x5", "vendor": "Standard Press", "name": "Postcard / Invite 7x5", "trimWIn": 7.0, "trimHIn": 5.0, "bleedIn": 0.125, "safeIn": 0.1875, "bleedWIn": 7.25, "bleedHIn": 5.25 },
+  { "id": "letter-flyer", "vendor": "Standard US Press", "name": "US Letter Flyer", "trimWIn": 8.5, "trimHIn": 11.0, "bleedIn": 0.125, "safeIn": 0.25, "bleedWIn": 8.75, "bleedHIn": 11.25 },
+  { "id": "a5-flyer", "vendor": "ISO International", "name": "A5 Flyer (148x210mm)", "trimWIn": 5.8268, "trimHIn": 8.2677, "bleedIn": 0.1181, "safeIn": 0.1969, "bleedWIn": 6.063, "bleedHIn": 8.5039 },
+  { "id": "a4-flyer", "vendor": "ISO International", "name": "A4 Flyer (210x297mm)", "trimWIn": 8.2677, "trimHIn": 11.6929, "bleedIn": 0.1181, "safeIn": 0.1969, "bleedWIn": 8.5039, "bleedHIn": 11.9291 },
+  { "id": "sticker-3x3", "vendor": "Sticker Mule / Printful", "name": "Square Sticker 3x3", "trimWIn": 3.0, "trimHIn": 3.0, "bleedIn": 0.125, "safeIn": 0.125, "bleedWIn": 3.25, "bleedHIn": 3.25 }
+]
